@@ -14,7 +14,7 @@ const CONFIG = {
   // ---------- Enregistrement des participants ----------
   // Colle ici l'URL de l'Apps Script Google (voir GUIDE.md, étape 1).
   // Laisse vide pour tester : le quiz marche en "mode test" sans rien enregistrer.
-  scriptUrl: "",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbz0DtSUfDfEEXbQm2pbyFyLSzqLtmEeSCIcCw2PJtADkLs5c3yiD0k0moTiHyeNIMHa/exec",
 
   // ---------- Services (liste déroulante) ----------
   // Mets [] pour ne pas demander le service.
