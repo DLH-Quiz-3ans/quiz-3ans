@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <div class="fond"></div>
+
+  <main class="carte">
+    <img class="logo" alt="" hidden>
+
+    <!-- Accueil -->
+    <section id="ecran-accueil" class="ecran actif">
+      <h1 id="titre"></h1>
+      <img class="ornement" alt="" hidden>
+      <p id="sous-titre" class="intro"></p>
+      <p id="nb-questions" class="petit"></p>
+      <button id="btn-start" class="btn">C'est parti !</button>
+    </section>
+
+    <!-- Questions -->
+    <section id="ecran-question" class="ecran">
+      <div class="progression"><div class="progression-barre"></div></div>
+      <p class="compteur"></p>
+      <p class="enigme" hidden></p>
+      <h2 class="q-texte"></h2>
+      <p class="consigne" hidden>Plusieurs réponses possibles : sélectionne-les puis valide.</p>
+      <div class="choix"></div>
+      <button id="btn-valider" class="btn" hidden>Valider</button>
+      <div class="feedback" hidden></div>
+      <button id="btn-suivant" class="btn" hidden>Question suivante</button>
+    </section>
+
+    <!-- Identité -->
+    <section id="ecran-identite" class="ecran">
+      <h2>Dernière étape !</h2>
+      <p class="intro">Indique ton nom pour recevoir ton ticket de tirage au sort.</p>
+      <form id="form-identite" novalidate>
+        <label>Prénom<input name="prenom" autocomplete="given-name" required maxlength="60"></label>
+        <label>Nom<input name="nom" autocomplete="family-name" required maxlength="60"></label>
+        <label id="champ-service">Service
+          <select name="service"><option value="">Choisis ton service</option></select>
+        </label>
+        <p class="erreur" hidden></p>
+        <button class="btn" type="submit">Recevoir mon ticket 🎟️</button>
+      </form>
+    </section>
+
+    <!-- Ticket -->
+    <section id="ecran-ticket" class="ecran">
+      <h2 id="ticket-titre">Bravo !</h2>
+      <p id="texte-fin" class="intro"></p>
+      <p class="demo" hidden>Mode test : ce ticket n'est pas enregistré (aucune URL Apps Script dans config.js).</p>
+      <img id="ticket-img" alt="Ton ticket de tirage au sort">
+      <div class="actions">
+        <button id="btn-png" class="btn">Télécharger en PNG</button>
+        <button id="btn-pdf" class="btn btn-secondaire">Télécharger en PDF</button>
+      </div>
+      <p class="petit">Sur iPhone, tu peux aussi appuyer longuement sur le ticket puis « Enregistrer dans Photos ».</p>
+    </section>
+  </main>
+
+  <script src="libs/jspdf.umd.min.js" defer></script>
+  <script src="app.js"></script>
+</body>
+</html>
