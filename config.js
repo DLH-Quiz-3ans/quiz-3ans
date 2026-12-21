@@ -76,10 +76,10 @@ const CONFIG = {
         "Vaiana",
       ],
       bonne: 2,
-      explication: "Le cadre du miroir s'inspire de la chevelure orée de Raiponce, le soleil quand à lui représente le Royaume de Corona",
+      explication: "Le cadre du miroir s'inspire de la chevelure dorée de Raiponce; le soleil quant à lui représente le royaume de Corona.",
     },
     {
-      question: "A partir de quel âge peut-on participer à Mon Rêve Royal ?",
+      question: "À partir de quel âge peut-on participer à Mon Rêve Royal ?",
       choix: [
         "3 ans",
         "4 ans",
@@ -90,7 +90,7 @@ const CONFIG = {
       explication: "",
     },
     {
-      question: "Au Royal Banquet; seule une princesse est représentée dans son portrait familial sur une Tapisserie de la salle du Prologue. Laquelle?",
+      question: "Au Royal Banquet, une seule une princesse est représentée avec sa famille sur une tapisserie de la salle du Prologue. Laquelle ?",
       choix: [
         "Jasmine",
         "Mulan",
@@ -101,7 +101,7 @@ const CONFIG = {
       explication: "",
     },
        {
-      enigme: "Nous officions au sein de la grande bibliothèque de l'hôtel. Il nous arrive de donner rendez-vous à nos invités dans le Lobby, afin de leur présenter quelques ouvrages dénichés au fil des rayonnages… et notre venue s'accompagne bien souvent d'une surprise royale.",
+      enigme: "Nous officions au sein de la grande bibliothèque de l'hôtel. Il nous arrive de donner rendez-vous à nos invités dans le lobby, afin de leur présenter quelques ouvrages dénichés au fil des rayonnages… et notre venue s'accompagne bien souvent d'une surprise royale.",
       question: "Qui sommes-nous ?",
       choix: [
         "Camille et Albert, de la Troupe Royale",
