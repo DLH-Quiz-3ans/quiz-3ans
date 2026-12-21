@@ -53,19 +53,19 @@ const CONFIG = {
       question: "Combien de fois retrouve-t-on le château de la Belle au bois dormant dans la décoration du Lobby ?",
       choix: ["1 fois", "2 fois", "3 fois", "4 fois", "5 fois"],
       bonne: 4,
-      explication: "4 fois : dans le lustre, sur la peinture de la cheminée et sur deux médaillons visibles sur les bureaux et sur le miroir de l'entrée côté parcs",
+      explication: "5 fois : dans le lustre, sur la peinture au-dessus de la cheminée et sur deux médaillons visibles sur deux des bureaux présent dans le Lobby; et le dernier sur le miroir de l'entrée côté parcs.",
     },
     {
       question: "Quelle fleur, symbole de la royauté, retrouve-t-on plusieurs fois au sein de la rotonde ?",
       choix: ["La rose", "La fleur de lys", "Le lotus", "La marguerite"],
       bonne: 1,
-      explication: "La fleur de lys, emblème historique de la royauté française, est présente à plusieurs endroits de la rotonde.",
+      explication: "La fleur de lys, emblème de la monarchie française, apparaît à plusieurs endroits de la rotonde.",
     },
     {
-      question: "Parmi ces histoires Disney, lesquelles sont associées au thème de l'hôtel ?",
+      question: "Parmi ces histoires Disney, lesquelles sont liées au thème de l'hôtel ?",
       choix: ["Cendrillon", "Peter Pan", "Le Roi Lion", "Hercule", "Les Mondes de Ralph"],
       bonne: [0, 2, 4],   // plusieurs bonnes réponses : mets-les entre crochets
-      explication: "",
+      explication: "Cendrillon n'est pas la seule histoire liée au thème royal de notre hôtel: Le Roi Lion et Le Monde de Ralph y ont aussi leur place ! En observant de près la décoration du lobby, vous découvrirez dans la bibliothèque les titres de nombreux comptes royaux Disney, ainsi qu'un tableau de la princesse Vanellope Von Schweetz, tout droit sortie du Monde de Ralph.",
     },
     {
       question: "De quelle princesse s'inspire le miroir orné d'un soleil que l'on retrouve dans les chambres ?",
