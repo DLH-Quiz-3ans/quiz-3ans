@@ -18,7 +18,7 @@ const CONFIG = {
 
   // ---------- Services (liste déroulante) ----------
   // Mets [] pour ne pas demander le service.
-  services: ["Réception", "Housekeeping", "Restauration", "Bar", "Maintenance", "Room Service", "Boutique", "Récréation", "Conciergerie", "Bagagerie"],
+  services: ["Réception", "Direction", "Housekeeping", "Restauration", "Bar", "Maintenance", "Room Service", "Boutique", "Récréation", "Conciergerie", "Bagagerie", "Stewarding"],
 
   // ---------- Style ----------
   // Polices : n'importe quelle police Google Fonts (https://fonts.google.com)
